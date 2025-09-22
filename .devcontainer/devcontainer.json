@@ -1,0 +1,11 @@
+{
+    "name": "TrafficLightControl_QS",
+    "image": "ubuntu:20.04",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {},
+        "ghcr.io/devcontainers/features/git:1": {}
+    },
+    "postCreateCommand": "bash .devcontainer/setup.sh",
+    "customizations": { "vscode": { "extensions": ["ms-python.python"] } },
+    "hostRequirements": { "cpus": 4, "memory": "8gb", "storage": "32gb" }
+}
